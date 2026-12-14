@@ -1,0 +1,1 @@
+{"name":"concrete-crown","version":"1.0.0","private":true,"scripts":{"dev":"vite game --host 0.0.0.0","start":"vite game --host 0.0.0.0","build":"node build.cjs","preview":"vite preview --host 0.0.0.0"},"devDependencies":{"vite":"^6.4.1"}}
